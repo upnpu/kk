@@ -68,6 +68,8 @@ quick_start.sh
 cmd/server/fileList.txt
 .fileList.txt
 1Panel.code-workspace
+!/.github/package/linux/1pctl
+!/.github/package/linux/install.sh
 
 core/.golangci.yml
 agent/.golangci.yml
